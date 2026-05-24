@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S.P. Home and Cleaning Company | St Louis Park, MN</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Lato:wght@400;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#4a7c59;--sage-dk:#365c42;--sage-lt:#eef4f0;--cream:#faf9f6;--gold:#c8973a;--text:#1c1c1c;--muted:#5a6570}
+body{font-family:'Lato',sans-serif;color:var(--text);background:#fff;line-height:1.65}
+nav{background:#fff;border-bottom:2px solid var(--sage-lt);display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;min-height:68px;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:.5rem}
+.nav-brand{font-family:'Raleway',sans-serif;font-size:1.15rem;font-weight:900;color:var(--sage-dk);text-decoration:none;letter-spacing:.01em}
+.nav-phone{background:var(--sage);color:#fff;font-weight:700;font-size:1rem;text-decoration:none;padding:.55rem 1.25rem;border-radius:30px}
+.nav-phone:hover{background:var(--sage-dk)}
+.hero{background:linear-gradient(135deg,var(--sage-dk) 0%,var(--sage) 100%);color:#fff;padding:5.5rem 1.5rem 5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero h1{font-family:'Raleway',sans-serif;font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;line-height:1.1;margin-bottom:.85rem;position:relative}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:1.12rem;max-width:500px;margin:0 auto 2rem;opacity:.92;position:relative}
+.cta-btn{display:inline-block;background:var(--gold);color:#fff;font-family:'Raleway',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.04em;padding:1rem 2.5rem;border-radius:30px;text-decoration:none;transition:background .2s;position:relative}
+.cta-btn:hover{background:#b0822e}
+.hero-note{margin-top:1.5rem;font-size:.87rem;opacity:.7;position:relative}
+.stars-bar{background:var(--sage-lt);border-bottom:1px solid #d5e6da;padding:1.5rem;display:flex;justify-content:center;align-items:center;gap:1rem;flex-wrap:wrap}
+.stars-bar .stars{color:#c8973a;font-size:1.3rem;letter-spacing:.05em}
+.stars-bar p{font-size:.92rem;font-weight:700;color:var(--sage-dk)}
+.services{padding:5rem 1.5rem;max-width:1080px;margin:0 auto}
+.eyebrow{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--sage);margin-bottom:.4rem}
+.h2{font-family:'Raleway',sans-serif;font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:900;margin-bottom:.5rem}
+.sub{color:var(--muted);max-width:520px;margin-bottom:3rem}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.svc{background:var(--cream);border-radius:12px;padding:2.25rem 1.75rem;border-top:4px solid var(--sage)}
+.svc:hover{box-shadow:0 6px 24px rgba(74,124,89,.12)}
+.svc .icon{font-size:2.2rem;margin-bottom:.85rem}
+.svc h3{font-family:'Raleway',sans-serif;font-weight:800;font-size:1.15rem;margin-bottom:.4rem;color:var(--sage-dk)}
+.svc p{font-size:.9rem;color:var(--muted)}
+.why{background:var(--sage-dk);color:#fff;padding:4.5rem 1.5rem;text-align:center}
+.why h2{font-family:'Raleway',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;margin-bottom:.5rem}
+.why p{max-width:500px;margin:0 auto 2.5rem;opacity:.85}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;max-width:800px;margin:0 auto}
+.why-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:1.5rem 1.25rem}
+.why-card .w-icon{font-size:1.8rem;margin-bottom:.5rem}
+.why-card h4{font-family:'Raleway',sans-serif;font-weight:800;font-size:.95rem;margin-bottom:.2rem}
+.why-card p{font-size:.83rem;opacity:.8}
+.cta-band{background:var(--cream);border-top:2px solid #d5e6da;border-bottom:2px solid #d5e6da;text-align:center;padding:4.5rem 1.5rem}
+.cta-band h2{font-family:'Raleway',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;color:var(--sage-dk);margin-bottom:.75rem}
+.cta-band p{max-width:460px;margin:0 auto 2rem;color:var(--muted)}
+.btn-sage{display:inline-block;background:var(--sage);color:#fff;font-family:'Raleway',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.04em;padding:1rem 2.5rem;border-radius:30px;text-decoration:none;transition:background .2s}
+.btn-sage:hover{background:var(--sage-dk)}
+.contact{padding:4rem 1.5rem;max-width:640px;margin:0 auto;text-align:center}
+.contact h2{font-family:'Raleway',sans-serif;font-size:1.9rem;font-weight:900;color:var(--sage-dk);margin-bottom:.4rem}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem;text-align:left}
+@media(max-width:460px){.contact-row{grid-template-columns:1fr}}
+.ci label{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:.2rem}
+.ci a,.ci span{font-size:1rem;font-weight:700;color:var(--text);text-decoration:none}
+.ci a:hover{color:var(--sage)}
+footer{background:var(--sage-dk);color:#b8d0be;text-align:center;padding:1.5rem;font-size:.87rem}
+footer strong{color:#fff}
+.sticky-bar{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--sage);padding:.9rem;text-align:center;z-index:200}
+.sticky-bar a{color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}
+@media(max-width:640px){.sticky-bar{display:block}body{padding-bottom:58px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-brand" href="#">S.P. Home &amp; Cleaning</a>
+  <a class="nav-phone" href="tel:+16124605096">(612) 460-5096</a>
+</nav>
+<section class="hero">
+  <h1>A Cleaner Home.<br><em>On Your Schedule.</em></h1>
+  <p>S.P. Home and Cleaning Company brings reliable, thorough cleaning to homes in St Louis Park and the surrounding Twin Cities area.</p>
+  <a class="cta-btn" href="tel:+16124605096">Call for a Free Estimate</a>
+  <p class="hero-note">St Louis Park, MN &bull; 45 Reviews &bull; 4.9&#9733; Rated</p>
+</section>
+<div class="stars-bar">
+  <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+  <p>4.9 Stars — 45 Customer Reviews</p>
+</div>
+<section class="services">
+  <p class="eyebrow">What We Offer</p>
+  <h2 class="h2">House Cleaning Services</h2>
+  <p class="sub">From weekly maintenance to one-time deep cleans — we take care of your home so you don't have to.</p>
+  <div class="svc-grid">
+    <div class="svc"><div class="icon">🧹</div><h3>Regular Cleaning</h3><p>Consistent weekly or bi-weekly service to keep your home fresh and tidy year-round.</p></div>
+    <div class="svc"><div class="icon">✨</div><h3>Deep Cleaning</h3><p>Top-to-bottom scrub of every room — baseboards, appliances, fixtures, and more.</p></div>
+    <div class="svc"><div class="icon">📦</div><h3>Move-In / Move-Out</h3><p>Leave your old place spotless or start fresh in a new one. We handle the details.</p></div>
+    <div class="svc"><div class="icon">📅</div><h3>One-Time Cleaning</h3><p>Need a single clean for a special occasion or seasonal refresh? We've got you covered.</p></div>
+  </div>
+</section>
+<section class="why">
+  <h2>Why Choose S.P. Home?</h2>
+  <p>We treat every home with care and attention — the same way we'd want our own home treated.</p>
+  <div class="why-grid">
+    <div class="why-card"><div class="w-icon">⭐</div><h4>4.9-Star Rated</h4><p>45 reviews from satisfied homeowners in the Twin Cities.</p></div>
+    <div class="why-card"><div class="w-icon">📍</div><h4>Local &amp; Reliable</h4><p>Based in St Louis Park — we show up on time, every time.</p></div>
+    <div class="why-card"><div class="w-icon">💬</div><h4>Free Estimates</h4><p>Call us and we'll give you a clear price with no surprises.</p></div>
+  </div>
+</section>
+<section class="cta-band">
+  <h2>Ready for a Cleaner Home?</h2>
+  <p>Call S.P. Home and Cleaning Company today for a free estimate. We'll work around your schedule.</p>
+  <a class="btn-sage" href="tel:+16124605096">Call (612) 460-5096</a>
+</section>
+<section class="contact">
+  <h2>Get in Touch</h2>
+  <p style="color:var(--muted)">Call us to schedule a free estimate — we'll walk through your needs and get you a price.</p>
+  <div class="contact-row">
+    <div class="ci"><label>Phone</label><a href="tel:+16124605096">(612) 460-5096</a></div>
+    <div class="ci"><label>Address</label><span>5775 Wayzata Blvd Suite 700<br>St Louis Park, MN 55416</span></div>
+  </div>
+</section>
+<footer><strong>S.P. Home and Cleaning Company LLC</strong> &bull; St Louis Park, MN &bull; (612) 460-5096 &bull; &copy; 2026</footer>
+<div class="sticky-bar"><a href="tel:+16124605096">&#128222; Call: (612) 460-5096</a></div>
+</body>
+</html>
